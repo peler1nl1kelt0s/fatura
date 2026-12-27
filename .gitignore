@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+otomasyon_altyapisi/cikti/
+otomasyon_altyapisi/data/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,49 @@
+{
+  "satici": {
+    "unvan": "BEYZER İNŞAAT TURİZM VE TEKSTİL SANAYİ TİCARET LİMİTED ŞİRKETİ",
+    "vkn": "1680522804",
+    "vergi_dairesi": "Küçükyalı VD",
+    "ilce": "Maltepe",
+    "il": "İstanbul",
+    "ulke": "Türkiye"
+  },
+  "alici_bim": {
+    "cari_id": 23,
+    "cari_kodu": "120.001.006",
+    "unvan": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+    "vkn": "1750051846",
+    "vergi_dairesi": "BÜYÜK MÜKELLEFLER VERGİ DAİRESİ",
+    "pk_adresi": "urn:mail:faturapk@bim.com.tr",
+    "adres": "Abdurrahmangazi Mahallesi Ebubekir Caddesi No:73",
+    "ilce": "SANCAKTEPE",
+    "il": "İSTANBUL",
+    "ulke": "Türkiye"
+  },
+  "fatura_ayarlari": {
+    "erp_base_url": "https://beyzer.isteerp.com",
+    "belge_turu": "Satış Faturası İrsaliyeli",
+    "senaryo": "TEMELFATURA",
+    "fatura_tipi": "SATIS",
+    "fatura_seri": "BYZ",
+    "para_birimi": "TRY",
+    "vade_gun": 60,
+    "odeme_kosulu_metni": "60 Gün Vade",
+    "fiyatlar_kdv_dahil_mi": false,
+    "taslak_modu": true,
+    "irsaliye_notu": "E-Fatura izni kapsamında elektronik ortamda iletilmiştir. İrsaliye yerine geçer."
+  },
+  "otomasyon_kurallari": {
+    "bekleme_gun_sayisi": 3,
+    "iptal_durumlari": ["IPTAL", "İPTAL", "CANCELLED", "IADE", "İADE"],
+    "izin_verilen_durumlar": ["ONAYLANDI", "KARGOLANDI", "TESLIM_EDILDI", "SEVK_EDILDI"],
+    "tckn_algoritma_dogrulamasi": false
+  },
+  "bim_aciklama_sablonu": [
+    "Müşteri Adı Soyadı: {musteri_ad_soyad}",
+    "TC Kimlik No: {tckn}",
+    "*{bolge_kodu}*",
+    "BİM Bölge Kodu: {bolge_kodu}",
+    "Mağaza Kodu: {magaza_kodu}",
+    "Ödeme Koşulu: {odeme_kosulu}"
+  ]
+}

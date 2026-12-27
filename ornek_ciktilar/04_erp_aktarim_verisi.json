@@ -1,0 +1,48 @@
+{
+  "belgeTuru": "Satış Faturası İrsaliyeli",
+  "taslakModu": true,
+  "ettn": "60182ad6-a059-4361-921c-0a0dfae7527c",
+  "onizlemeFaturaNo": "BYZ2026000000001",
+  "genelBilgiler": {
+    "depo": "Merkez",
+    "cariId": 23,
+    "cariKodu": "120.001.006",
+    "cariUnvan": "BİM BİRLEŞİK MAĞAZALAR A.Ş.",
+    "paraBirimi": "TRY",
+    "tipi": "Eticaret",
+    "fiyatTipi": "Toptan Fiyatı",
+    "belgeTarihi": "27.12.2026",
+    "vadeTarihi": "25.02.2027",
+    "vadeGun": 60,
+    "siparisNo": "BIM-2026-9545001",
+    "siparisTarihi": "22.12.2026"
+  },
+  "eFaturaBilgileri": {
+    "pkAdresi": "urn:mail:faturapk@bim.com.tr",
+    "faturaSeri": "BYZ",
+    "faturaTipi": "SATIS",
+    "faturaSenaryo": "TEMELFATURA",
+    "orderReference": {
+      "id": "BIM-2026-9545001",
+      "issueDate": "2026-12-22"
+    }
+  },
+  "tekSatirAciklama": false,
+  "aciklama": "Müşteri Adı Soyadı: Emre Dirik\nTC Kimlik No: 12345678901\n*9545*\nBİM Bölge Kodu: 9545\nMağaza Kodu: T091\nÖdeme Koşulu: 60 Gün Vade",
+  "satirlar": [
+    {
+      "siraNo": 1,
+      "hesapTipi": "Stok",
+      "barkod": "9900000817190",
+      "hesapKodu": "1649307",
+      "hesapAdi": "Dolaplı Mutfak Adası- Beyaz/ Atlantik Çam",
+      "miktar": 1.0,
+      "birim": "Adet",
+      "birimFiyatKdvHaric": 7500.0,
+      "kdvOrani": 10.0,
+      "tutarKdvHaric": 7500.0,
+      "kdvTutari": 750.0,
+      "tutarKdvDahil": 8250.0
+    }
+  ]
+}

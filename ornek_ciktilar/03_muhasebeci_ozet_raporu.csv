@@ -1,0 +1,6 @@
+﻿Sipariş No;Sipariş Tarihi;Müşteri Adı Soyadı;BİM Bölge Kodu;Mağaza Kodu;İşlem Durumu;Fatura No;ETTN;Matrah (TL);KDV (TL);Genel Toplam (TL);Açıklama / Mesaj
+BIM-2026-9545001;2026-12-22;Emre Dirik;9545;T091;TASLAK_OLUSTURULDU;BYZ2026000000001;60182ad6-a059-4361-921c-0a0dfae7527c;7.500,00;750,00;8.250,00;BİM UBL-TR XML + İşteOne ERP taslak kaydı başarıyla üretildi.
+BIM-2026-9545002;2026-12-23;Ayşe Yılmaz;9545;T104;TASLAK_OLUSTURULDU;BYZ2026000000002;a50310a1-b3c6-4756-bbbe-59aa80f6c6e3;16.000,00;1.600,00;17.600,00;BİM UBL-TR XML + İşteOne ERP taslak kaydı başarıyla üretildi.
+BIM-2026-9545003;2026-12-26;Mehmet Kaya;9545;T091;BEKLEMEDE;;;0,00;0,00;0,00;İptal bekleme süresi dolmadı (1/3 gün).
+BIM-2026-9545004;2026-12-21;Fatma Demir;9545;T088;ATLANDI_IPTAL;;;0,00;0,00;0,00;Sipariş durumu 'IPTAL' olduğu için faturalandırılmadı.
+BIM-2026-9545005;2026-12-21;Ali Çelik;9545;T091;HATALI;;;0,00;0,00;0,00;Doğrulama hatası: TC Kimlik No 11 haneli rakam olmalıdır (gelen: '12345')
